@@ -1,0 +1,105 @@
+/* Reset default spacing */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Navbar Container */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #222;
+  color: white;
+  padding: 15px 30px;
+  position: relative;
+}
+
+/* Brand Logo */
+.logo {
+  font-size: 24px;
+  font-weight: bold;
+}
+
+/* Navigation Links */
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+}
+
+.nav-links a {
+  color: white;
+  text-decoration: none;
+  font-size: 16px;
+}
+
+/* Cart & Login */
+.nav-actions {
+  display: flex;
+  gap: 20px;
+}
+
+.nav-actions a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+/* Hide Checkbox & Hamburger on Desktop */
+#menu-toggle {
+  display: none;
+}
+
+.hamburger {
+  display: none;
+  font-size: 28px;
+  cursor: pointer;
+}
+
+/* Page Content */
+.content {
+  padding: 20px 30px;
+}
+
+/* Mobile Responsive Design (Screens smaller than 768px) */
+@media (max-width: 768px) {
+  /* Show hamburger icon */
+  .hamburger {
+    display: block;
+  }
+
+  /* Hide menu links by default on mobile */
+  .nav-links {
+    display: none;
+    flex-direction: column;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    background-color: #333;
+    text-align: center;
+    padding: 15px 0;
+    gap: 15px;
+  }
+
+  /* Show menu when hamburger checkbox is clicked */
+  #menu-toggle:checked ~ .nav-links {
+    display: flex;
+  }
+}
+/* Footer / Student Details Styling */
+.student-info {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  background-color: #f1f1f1;
+  color: #333;
+  text-align: center;
+  padding: 10px;
+  font-weight: bold;
+  border-top: 1px solid #ccc;
+}
+

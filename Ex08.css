@@ -1,0 +1,63 @@
+/* Outer box border matching the output */
+.container {
+    border: 2px solid black;
+    padding: 10px;
+}
+
+/* 1. BLOCK: Takes full width across the top */
+header {
+    display: block;
+    background-color: #d3d3d3;
+    text-align: center;
+    padding: 15px;
+    font-size: 18px;
+    margin-bottom: 15px;
+}
+
+/* 2. INLINE: Stays inside the same line without breaking */
+.highlight {
+    display: inline;
+    color: red;
+}
+
+/* 3. INLINE-BLOCK: Sits side-by-side while allowing padding & margins */
+.nav-inline-block {
+    margin-bottom: 10px;
+}
+
+.nav-inline-block a {
+    display: inline-block;
+    background-color: #add8e6; /* Light blue */
+    color: #00008b;
+    text-decoration: none;
+    padding: 6px 10px;
+    margin-right: 5px;
+}
+
+/* 4. FLOAT: Aligns links side-by-side to the left */
+.nav-float a {
+    float: left;
+    background-color: #90ee90; /* Light green */
+    color: #006400;
+    text-decoration: none;
+    padding: 6px 10px;
+    margin-right: 5px;
+}
+
+/* 5. CLEAR: Stops elements below from wrapping around floated links */
+.clear {
+    clear: both;
+}
+
+/* Styling for Name and Roll Number */
+.student-info {
+    margin-top: 15px;
+    padding-top: 10px;
+    border-top: 1px dashed gray;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+}
+
+.student-info p {
+    margin: 4px 0;
+}

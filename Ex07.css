@@ -1,0 +1,90 @@
+
+        /* Page Styling */
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            margin: 0;
+            padding: 0;
+        }
+
+        /* Header Bar */
+        .header {
+            background-color: #222222;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            font-size: 24px;
+            font-weight: bold;
+        }
+
+        /* Product Card Container */
+        .product-card {
+            background-color: white;
+            width: 300px;
+            margin: 30px auto; /* Centers the card */
+            padding: 15px;
+            border: 1px solid #dddddd;
+            border-radius: 5px;
+        }
+
+        /* Product Image */
+        .product-card img {
+            width: 100%;
+            height: 250px;
+            object-fit: contain;
+        }
+
+        /* Product Title */
+        .title {
+            font-size: 18px;
+            font-weight: bold;
+            color: #111111;
+            margin: 10px 0 5px 0;
+        }
+
+        /* Product Description */
+        .description {
+            font-size: 13px;
+            color: #666666;
+            margin: 0 0 10px 0;
+        }
+
+        /* Pricing */
+        .price {
+            font-size: 16px;
+            font-weight: bold;
+            color: #28a745; /* Green price */
+            margin-bottom: 15px;
+        }
+
+        .old-price {
+            font-size: 14px;
+            color: #999999;
+            text-decoration: line-through;
+            margin-left: 8px;
+            font-weight: normal;
+        }
+
+        /* Add to Cart Button */
+        .btn {
+            background-color: #007bff;
+            color: white;
+            border: none;
+            width: 100%;
+            padding: 10px;
+            font-size: 15px;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+
+        .btn:hover {
+            background-color: #0056b3;
+        }
+
+                .footer {
+            text-align: center;
+            margin-top: 20px;
+            font-size: 14px;
+            color: #555555;
+            font-weight: bold;
+        }

@@ -1,0 +1,110 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #d9f2ec;
+    display: flex;
+    flex-direction:column;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+span {
+  color: #1558b0;
+}
+
+
+.id-card {
+    width: 340px;
+    background-color: #c5ede4; 
+    border: 2px solid #2c5e58;
+    border-radius: 12px;
+    padding: 15px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+
+.college-header {
+    background-color: #1558b0;
+    color: white;
+    text-align: center;
+    padding: 14px 10px;
+    border-radius: 8px;
+    margin-bottom: 18px;
+}
+
+.college-header h2 {
+    font-size: 20px;
+    letter-spacing: 1px;
+    margin-bottom: 4px;
+}
+
+.college-header p {
+    font-size: 11px;
+    color: #dbeafe;
+    margin-bottom: 10px;
+}
+
+.college-header h3 {
+    font-size: 13px;
+    letter-spacing: 0.5px;
+    font-weight: bold;
+}
+
+
+.student-photo {
+    width: 110px;
+    height: 130px;
+    margin: 0 auto 20px auto; 
+    border: 2px solid #4a7c75;
+    border-radius: 6px;
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.student-photo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; 
+}
+
+
+.student-details {
+    padding: 0 10px;
+    margin-bottom: 22px;
+}
+
+.detail-row {
+    display: flex;
+    justify-content: space-between; 
+    margin-bottom: 14px;
+    font-size: 14px;
+}
+
+.detail-row span {
+    font-weight: bold;
+    color: #1f4e48;
+}
+
+.detail-row p {
+    font-weight: bold;
+    color: #1a3c38;
+}
+
+
+.card-footer {
+    display: flex;
+    justify-content: space-between;
+    padding: 0 10px;
+    font-size: 11px;
+    font-weight: bold;
+    color: #1f4e48;
+}
